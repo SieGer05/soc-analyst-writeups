@@ -31,6 +31,10 @@ All writeups are available in **English** and **French** versions. 🌍
   * [English Version](LetsDefend-Remote-Working-Challenge-Eng.md)
   * [French Version](LetsDefend-Remote-Working-Challenge-Fr.md)
 
+* **SOC101 - Phishing Mail Detected**
+
+  * [English Version](SOC101-Phishing-Mail-Detected-Eng.md)
+  * [French Version](SOC101-Phishing-Mail-Detected-Fr.md)
 ---
 
 ## Purpose of This Repo
